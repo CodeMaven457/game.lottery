@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lottery Game</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body style="background-color: rgb(174, 232, 236);">
+    <div class="container">
+        <h1 style="color: black;">LOTTERY GAME GENERATOR</h1>
+        <p>ENTER A LOTTERY NUMBER BETWEEN 1 AND 100:</p>
+
+        <input type="number" id="userInput" min="1" max="100" placeholder="ENTER A NUMBER (1-100)">
+        <button id="checkButton" style="color: cadetblue;">CHECK IF YOU WON</button>
+
+        <div id="result" class="result" style="display: none;">
+            <h2 style="color: black;">YOUR INPUT: <span id="usernumber">?</span></h2>
+            <p id="message"></p>
+        </div>
+
+        <div id="winningNumber" style="display: none;">
+            <h3 style="color: black;">WINNING NUMBER: <span id="Winning">?</span></h3>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
